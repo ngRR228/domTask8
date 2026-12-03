@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Публикации</h1>
+
+        <section class="form-section">
+            <h2>Создать пост</h2>
+
+            <form class="form">
+                <label for="title">Заголовок</label>
+                <input type="text" id="title" placeholder="Введите заголовок">
+                <p class="inputValidationError error"></p>
+
+                <label for="body">Текст</label>
+                <textarea id="body" placeholder="Введите текст"></textarea>
+                <p class="textValidationError error"></p>
+
+                <button type="submit" id="publishBtn">
+                    Опубликовать
+                </button>
+            </form>
+        </section>
+
+        <p id="status"></p>
+
+        <section class="posts-section">
+            <h2>Список постов</h2>
+            <div class="showCards"></div>
+        </section>
+    </main>
+
+</body>
+</html>
